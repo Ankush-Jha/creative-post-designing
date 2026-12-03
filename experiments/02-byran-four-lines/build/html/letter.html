@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url("file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/fonts/Archivo%5Bwdth,wght%5D.ttf");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:News;src:url("file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/fonts/Newsreader%5Bopsz,wght%5D.ttf");font-weight:200 800}
+@font-face{font-family:News;font-style:italic;src:url("file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/fonts/Newsreader-Italic%5Bopsz,wght%5D.ttf");font-weight:200 800}
+@font-face{font-family:Plex;src:url("file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/fonts/IBMPlexSans%5Bwdth,wght%5D.ttf");font-weight:100 700;font-stretch:85% 100%}
+@font-face{font-family:Mono;src:url("file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/fonts/IBMPlexMono-Medium.ttf")}
+@font-face{font-family:Pen;src:url("file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/fonts/NanumPenScript-Regular.ttf")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:transparent}
+.slide{position:relative;width:811px;height:700px;color:#23211e;font-family:Plex;--color-mark-ink:#C8102E}
+.marks{position:absolute;inset:0;width:811px;height:700px;pointer-events:none;overflow:visible}
+.pad{position:absolute;left:46px;top:34px;width:731px}
+.head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #2a2824;padding-bottom:10px}
+.lender{font:600 17px/1.2 Plex;letter-spacing:.14em;text-transform:uppercase;color:#4a4740}
+.lender small{display:block;font:400 15px/1.3 Plex;letter-spacing:.04em;text-transform:none;color:#6b675e}
+.stamp{font:700 17px/1 Plex;letter-spacing:.16em;color:#C8102E;border:2.5px solid #C8102E;padding:6px 10px 5px;transform:rotate(-7deg);opacity:.85}
+h2{font:500 33px/1.1 News;margin:16px 0 4px}
+.dear{font:400 19px/1.3 Plex;color:#4a4740;margin-bottom:8px}
+.row{display:grid;grid-template-columns:400px 1fr;align-items:center;column-gap:26px;min-height:46px}
+.row.tall{min-height:84px}
+.field{display:flex;align-items:baseline;font:500 21px/1.2 Plex;border-bottom:1.5px dotted #8d887c;padding:6px 0 7px}
+.field .lab{flex:1}
+.field .val{font:500 21px/1 Mono;color:#3b3833}
+.note{font:400 33px/0.98 Pen;color:#C8102E}
+.note .num{display:inline-block;font:400 34px/1 Pen;margin-right:2px}
+.fine{font:400 17px/1.35 Plex;color:#4a4740}</style></head><body>
+<div class="slide">
+ <div class="pad">
+  <div class="head"><p class="lender">Your lender<small>Mortgage services</small></p><p class="stamp">ILLUSTRATIVE</p></div>
+  <h2>Mortgage Renewal Statement</h2>
+  <p class="dear">Dear homeowner, your term ends soon. Here is your renewal offer.</p>
+  <div class="row"><p class="field"><span class="lab">Balance at renewal</span><span class="val">$ ___,___</span></p><div></div></div>
+  <div class="row tall"><p class="field"><span class="lab">Interest rate</span><span class="val" id="rate">___ %</span></p><div class="note"><span class="num" data-mark="circle" data-mark-pad="6">1</span> Ask for less. You may qualify for a lower rate.</div></div>
+  <div class="row tall"><p class="field"><span class="lab"><span id="term">Term</span></span><span class="val">__ years</span></p><div class="note"><span class="num" data-mark="circle" data-mark-pad="6">2</span> You don’t have to stay with this lender.</div></div>
+  <div class="row"><p class="field"><span class="lab">Payment frequency</span><span class="val">________</span></p><div></div></div>
+  <div class="row tall"><p class="field"><span class="lab"><span id="fees">Charges or fees</span></span><span class="val">$ _____</span></p><div class="note"><span class="num" data-mark="circle" data-mark-pad="6">3</span> Switching? Ask the new lender to cover costs.</div></div>
+  <div class="row tall"><p class="fine" id="auto">If we don’t hear from you by your maturity date, your mortgage will renew automatically.</p><div class="note"><span class="num" data-mark="circle" data-mark-pad="6">4</span> Do nothing and it may renew on its own.</div></div>
+ </div>
+ <svg class="marks under"></svg><svg class="marks over"></svg>
+</div>
+<script id="draws" type="application/json">[
+ {"shape":"circle","sel":"#rate","pad":10},
+ {"shape":"underline","sel":"#term"},
+ {"shape":"circle","sel":"#fees","pad":8},
+ {"shape":"bracket","sel":"#auto"}
+]</script>
+<script>window.HAND={seed:'byran-peters-02',pen:'marker',color:'#C8102E',weight:5.2,wobble:1}</script>
+<script src="file:///Users/ankushjha/Work/bots/graphic%20reels/content-desk/statics/assets/hand.js"></script></body></html>

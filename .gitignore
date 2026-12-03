@@ -1,0 +1,5 @@
+.DS_Store
+# large intermediate 2x render masters (re-created by build.mjs)
+build/html/*@2x.png
+experiments/*/build/html/*@2x.png
+node_modules/
