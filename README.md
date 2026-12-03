@@ -43,5 +43,5 @@ Needs the Studio machine: fonts, playwright-core and sharp are read from `/Users
 - Every client's post is different (Instagram originality rule, 30 Apr 2026).
 - Proofs only. Nothing here has been posted.
 
-## Confidential
-Contains client names, licence numbers, footer images and contact details. Keep this repository private.
+## Note on client material
+The experiments use one client's public business details (name, licence numbers, footer with contact details), as shown on his own website and Instagram. The posts here are unposted proofs for research: the brokerage name is still awaiting the client's confirmation, and the images are AI-generated.
